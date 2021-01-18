@@ -8,4 +8,4 @@ Customizable to your needs and preferences; a safe and secure way of team voting
 Enable Macros
 
 # Collaboration
-If you are interested in contributing to this project, feel free to get in touch at pzhang.pro at gmail
+If you are interested in contributing to this project, feel free to get in touch: pzhang.pro at gmail
